@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@custom-variant hc (&:where(.hc, .hc *));
+
+@layer base {
+  html {
+    font-size: 18px;
+    font-family: "Public Sans", system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  html.a11y-large {
+    font-size: 22.5px;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #0f172a;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+  }
+
+  html.hc body {
+    background-color: #000000;
+    color: #ffffff;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  }
+
+  :focus-visible {
+    outline: 3px solid #0f4c81;
+    outline-offset: 2px;
+  }
+
+  html.hc :focus-visible {
+    outline: 3px solid #facc15;
+    outline-offset: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

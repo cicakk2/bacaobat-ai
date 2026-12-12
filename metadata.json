@@ -1,0 +1,6 @@
+{
+  "name": "BacaObat AI",
+  "description": "Asisten aksesibilitas informasi kesehatan untuk lansia dan keluarga yang membacakan serta menjelaskan label obat dan resep medis dalam bahasa Indonesia sederhana.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
